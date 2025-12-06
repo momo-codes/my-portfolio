@@ -17,6 +17,8 @@ h1,h2{
 section:not(#faq){
     border: 100px;
     border-radius: 10px;
+    padding: 5px;
+    box-sizing: border-box;
     background-color: rgb(206, 208, 212);
 }
 section:not(#faq):hover {
